@@ -1,2 +1,70 @@
-# campus-water-server
-基于SpringBoot3+Vue3前后端分离的校园用水管理系统，系统包含管理员、宿管、学生角色，功能如下： 管理员：首页统计（用水统计、学生统计）；楼栋管理；宿舍管理；学生管理；宿管管理；水表管理；用水账单；设备检修；单价管理；系统留言；公告信息；个人信息；修改密码。 宿舍管理员：楼栋管理；宿舍管理；学生管理；水表管理；用水账单；设备检修；单价管理；系统留言；公告信息；个人信息；修改密码。 学生：水表管理；用水账单；设备检修；单价管理；系统留言；公告信息；个人资料；修改密码。 系统界面美观大方，功能丰富，使用了SpringBoot3、Vue3、Element-Plus、Echarts等技术栈。
+## 【原创】SpringBoot3+Vue3前后端分离的会员信息管理网站
+
+## 系统介绍
+
+基于SpringBoot+Vue前后端分离的会员信息管理网站，系统包含管理员、员工、会员角色，功能如下：
+- 管理员：首页统计（会员统计、营业额统计）、会员管理、员工管理、商品管理、订单管理、礼品管理、礼品兑换、充值管理、积分变更、会员等级、系统配置、留言管理、公告信息、个人信息密码修改。
+- 员工：商品信息、订单管理、礼品信息、礼品兑换、充值管理、积分变更、会员等级查看、公告查看、个人信息密码修改。
+会员：注册、登录（支持人脸识别登录）、商品查看、订单查看、礼品查看（兑换）、礼品兑换管理、充值管理、积分变更、会员等级、留言管理、公告信息、个人信息、修改密码、充值。
+系统界面美观大方，功能丰富，使用了SpringBoot、Vue、ElementUI、Echarts等技术栈。
+
+项目由本人原创开发，经过多次测试，项目运行无问题，请放心使用，作者QQ：1344127185。
+
+## 使用技术
+
+服务器端技术栈：
+
+- Springboot3
+- SpringMvc
+- Mybatis
+- MySQL
+
+前端技术栈：
+
+- vue3
+- element-plus
+- axios
+- echarts
+
+## 环境介绍
+
+- IDEA集成环境
+- JDK17+
+- MySQL8.0+
+
+可提供所有运行软件、远程安装、技术指导。
+
+## 运行截图：
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/1.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/2.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/3.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/4.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/5.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/6.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/7.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/8.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/9.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/10.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/11.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/12.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/13.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/14.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/15.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/16.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/17.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/18.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/19.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/20.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/21.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/22.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/23.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/24.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/25.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/26.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/27.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/28.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/29.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/30.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/31.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/32.png)
+![](https://github.com/itcoderyhl/campus-water-server/blob/main/images/33.png)
